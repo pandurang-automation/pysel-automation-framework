@@ -1,0 +1,10 @@
+# virtual env
+venv/
+.venv/
+
+# pycharm files
+.idea/
+
+# python cache
+__pycache__/
+*.pyc
